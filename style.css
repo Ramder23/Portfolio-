@@ -1,0 +1,359 @@
+/* ===== Global Styles ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif; 
+}
+body {
+  /* NEW: Deep dark background */
+  background-color: #111111; 
+  /* NEW: Light text color */
+  color: #EEEEEE; 
+  line-height: 1.6;
+  
+  /* REMOVED: Light background gradient */
+  /* background: linear-gradient(135deg, #e3f2fd, #ffffff); */
+}
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  /* NEW: Dark header background */
+  background: #111111; 
+  /* NEW: Darker, subtle shadow */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4); 
+  z-index: 1000;
+}
+.logo {
+  font-size: 1.5em;
+  font-weight: 600;
+}
+
+.logo span {
+  /* NEW: Neon Accent Color */
+  color: #00FFFF;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  /* NEW: Lighter link text */
+  color: #AAAAAA; 
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  /* NEW: Neon Accent Color on hover */
+  color: #00FFFF;
+  /* NEW: Subtle glow on hover */
+  text-shadow: 0 0 5px rgba(0, 255, 255, 0.5); 
+}
+
+/* ===== Sections ===== */
+.section {
+  padding: 100px 8%;
+  min-height: 100vh;
+  background-color: #111111;
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  /* NEW: Match light body text color */
+  color: #EEEEEE; 
+}
+/* ===== Home Section ===== */
+.home {
+  /* You need a dark/abstract background image here, or replace it with a particle effect */
+   
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white; 
+  position: relative; 
+  display: flex; 
+  align-items: center; /* Center content vertically in the available space */
+  justify-content: left;
+  text-align: left;
+  min-height: 100vh;
+}
+
+.home::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  /* Darker overlay to make neon text pop */
+  background: rgba(0,0,0,0.6); 
+  z-index: 1; 
+}
+.home .content {
+  position: relative;
+  z-index: 2; 
+  max-width: 600px;
+  /* Add padding to center content away from screen edge */
+  padding-left: 8%;
+}
+
+
+
+.home h1 {
+  /* NEW: Make the name MASSIVE */
+  font-size: 5em; 
+  margin-bottom: 5px; /* Reduce space below name */
+  line-height: 1; /* Keep name tight */
+ color: #EEEEEE; /* Start with white text */
+}
+
+.home h1 span {
+  /* NEW: Apply the Neon Accent Color */
+  color: #00FFFF; 
+  /* NEW: Create the Neon Glow Effect */
+  text-shadow: 
+    0 0 10px rgba(0, 255, 255, 0.8), /* Soft inner glow */
+    0 0 20px rgba(0, 255, 255, 0.6), /* Medium glow */
+    0 0 40px rgba(0, 255, 255, 0.4); /* Wide outer glow */
+}
+
+.home p {
+  font-size: 1.2em; /* Make it slightly bigger */
+  margin-bottom: 25px;
+  color: #BBBBBB; /* Slightly lighter grey */
+}
+
+.btn {
+  display: inline-block;
+  /* NEW: Transparent background with neon border */
+  background-color: transparent;
+  color: #00FFFF; /* Neon text color */
+  padding: 10px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+  
+  /* NEW: Neon border and box shadow */
+  border: 2px solid #00FFFF;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.6); 
+}
+
+.btn:hover {
+  /* NEW: Fill the button with the neon color on hover */
+  background-color: #00FFFF;
+  color: #111111; /* Dark text on hover */
+  /* Remove box shadow on hover for contrast */
+  box-shadow: none; 
+}
+/* ===== About Section ===== */
+.about p {
+  max-width: 500px;
+  font-size: 1.05em;
+  color:white ;
+ 
+}
+
+/* ===== Skills Section ===== */
+.skills-list {
+  /* ... (remains unchanged) ... */
+  margin-top: 30px; /* Increase spacing a bit */
+}
+
+.skill {
+  padding: 20px; /* Increase padding for a cleaner look */
+  text-align: center;
+  /* Darker background for skill blocks */
+  background: #1A1A1A; 
+  border-radius: 10px;
+  font-weight: 500;
+  color: #EEEEEE; 
+  transition: all 0.3s ease-in-out; /* Use 'all' for smoother transition */
+  
+  /* NEW: Subtle Dark Border to define the card in the dark background */
+  border: 1px solid #333333; 
+  
+  /* NEW: Use a subtle box-shadow that looks like a lift, not just a stain */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5); 
+}
+/* ===== Projects Section ===== */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.project-card {
+  /* NEW: Darker background for project cards */
+  background: #222222; 
+  border-radius: 12px;
+  overflow: hidden;
+  /* NEW: Darker box shadow */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3); 
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  /* NEW: Neon glow on hover */
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4); 
+}
+.project-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.project-card h3 {
+  font-size: 1.3em;
+  margin: 15px;
+}
+
+.project-card p {
+  font-size: 1em;
+  /* NEW: Lighter grey text */
+  color: #BBBBBB; 
+  margin: 0 15px 15px;
+}
+
+.project-card .btn {
+  display: block;
+  text-align: center;
+  margin: 0 15px 15px;
+}
+
+.skill:hover {
+  transform: translateY(-8px); /* More pronounced lift */
+  
+  /* NEW: Stronger Neon Glow Box Shadow */
+  box-shadow: 
+    0 0 5px #00FFFF, 
+    0 0 20px rgba(0, 255, 255, 0.4); 
+    
+  /* NEW: Change the border to the neon color */
+  border: 1px solid #00FFFF;
+  
+  /* OPTIONAL: Slight background highlight on hover */
+  background: #2A2A2A; 
+}
+
+/* ===== Contact Section ===== */
+.contact p {
+  font-size: 1.1em;
+  margin-bottom: 15px;
+}
+
+.contact a.btn {
+  margin-top: 10px;
+}
+
+/* ===== Contact Section Layout (Two Columns) ===== */
+.contact {
+    /* Ensure section content is centered */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.contact-container {
+    /* This container holds the side-by-side elements */
+    display: flex;
+    
+    /* THE KEY: Reverses the order of children (Form goes right, Info goes left) */
+    flex-direction: row-reverse; 
+    
+    gap: 50px;
+    max-width: 1000px; /* Set max width for the two columns */
+    width: 100%;
+    margin-top: 40px;
+    align-items: flex-start;
+    text-align: left;
+    padding: 0 8%;
+}
+
+.contact-form {
+    /* Form takes up more space on the right */
+    flex: 2; 
+}
+
+.contact-info {
+    /* Info block takes up less space on the left */
+    flex: 1; 
+}
+
+/* ADD form input styling for aesthetics */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #333333; /* Dark border */
+    border-radius: 6px;
+    background-color: #222222; /* Darker background */
+    color: #EEEEEE;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #00FFFF;
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.5); /* Neon glow on focus */
+
+/* ===== Footer ===== */
+footer {
+  text-align:center;
+  padding: 20px;
+  /* NEW: Dark footer background */
+  background: #1A1A1A; 
+  font-size: 0.9em;
+  color:white;
+}
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+
+  .home h1 {
+    font-size: 2em;
+  }
+}
+
+@media (max-width: 768px) {
+    /* ... existing media query rules ... */
+
+    .contact-container {
+        /* On small screens, stack the columns vertically */
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contact-form, .contact-info {
+        width: 100%;
+        max-width: 400px; /* Prevents form from getting too wide */
+    }
+}
